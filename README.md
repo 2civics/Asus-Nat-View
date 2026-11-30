@@ -201,6 +201,8 @@ $Shortcut.Save()
   Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned
   ```
 
+---
+
 ## License
 
-MIT License
+Licensed under the [MIT License](LICENSE) — Copyright (c) 2026 Danny Wareham (`waresoft` / `2civics`).
