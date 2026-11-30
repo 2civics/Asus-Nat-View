@@ -4,6 +4,7 @@
 [![GitHub Release](https://img.shields.io/github/v/release/2civics/Asus-Nat-View?label=GitHub%20Release&color=2EA44F&cacheSeconds=3600)](https://github.com/2civics/Asus-Nat-View/releases/tag/v.1.0.0)
 [![PowerShell 5.1 | 7.x](https://img.shields.io/badge/PowerShell-5.1%20%7C%207.x-5391FE)](https://www.powershellgallery.com/packages/AsusNatView/1.0.0)
 [![Platform Windows](https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011-0078D6)](https://github.com/2civics/Asus-Nat-View)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 [PowerShell Gallery](https://www.powershellgallery.com/packages/AsusNatView/1.0.0) | [GitHub Releases](https://github.com/2civics/Asus-Nat-View/releases) | [Report an Issue](https://github.com/2civics/Asus-Nat-View/issues)
 
