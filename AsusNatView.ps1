@@ -1,6 +1,6 @@
-﻿<#PSScriptInfo
+<#PSScriptInfo
 
-.VERSION 1.0.1
+.VERSION 1.0.2
 
 .GUID 8d9d0938-28c8-4452-aa33-da63453870d0
 
@@ -17,7 +17,7 @@
 .PROJECTURI https://github.com/2civics/Asus-Nat-View
 
 .RELEASENOTES
-v1.0.1: Now signed with Microsoft Azure Artifact Signing (Authenticode). No functional changes from the previous version.
+v1.0.2: Now signed with Microsoft Azure Artifact Signing (Authenticode). No functional changes from the previous version.
 Initial public release of **AsusNatView** (`AsusNatView.ps1`), a compact Windows WPF utility for inspecting live `iptables` NAT chains on ASUS routers over SSH.
 
 ### Highlights
@@ -42,6 +42,9 @@ Initial public release of **AsusNatView** (`AsusNatView.ps1`), a compact Windows
     Connects to an ASUS router over SSH using key-based authentication, queries the
     specified iptables NAT chain, and renders packet/byte counters and rule details
     in a dark-mode-aware WPF DataGrid with real-time search filtering.
+
+
+
 
 .PARAMETER RouterIP
     IP address or hostname of the ASUS router. Defaults to 192.168.50.1.
@@ -471,11 +474,12 @@ $Window.Add_KeyDown({
 })
 
 [void]$Window.ShowDialog()
+
 # SIG # Begin signature block
 # MII9HAYJKoZIhvcNAQcCoII9DTCCPQkCAQExDzANBglghkgBZQMEAgEFADB5Bgor
 # BgEEAYI3AgEEoGswaTA0BgorBgEEAYI3AgEeMCYCAwEAAAQQH8w7YFlLCE63JNLG
-# KX7zUQIBAAIBAAIBAAIBAAIBADAxMA0GCWCGSAFlAwQCAQUABCDhrp1QawqLoVJ5
-# Ej7PMR9mJVQbRqv3fq4h8RQSRoqXi6CCId4wggXMMIIDtKADAgECAhBUmNLR1FsZ
+# KX7zUQIBAAIBAAIBAAIBAAIBADAxMA0GCWCGSAFlAwQCAQUABCCp/0PnPVoL2wY2
+# hTjejBOIEPyZLKvRisa8TiavRVnGmaCCId4wggXMMIIDtKADAgECAhBUmNLR1FsZ
 # lUgTecgRwIeZMA0GCSqGSIb3DQEBDAUAMHcxCzAJBgNVBAYTAlVTMR4wHAYDVQQK
 # ExVNaWNyb3NvZnQgQ29ycG9yYXRpb24xSDBGBgNVBAMTP01pY3Jvc29mdCBJZGVu
 # dGl0eSBWZXJpZmljYXRpb24gUm9vdCBDZXJ0aWZpY2F0ZSBBdXRob3JpdHkgMjAy
@@ -660,20 +664,20 @@ $Window.Add_KeyDown({
 # aWNyb3NvZnQgQ29ycG9yYXRpb24xKzApBgNVBAMTIk1pY3Jvc29mdCBJRCBWZXJp
 # ZmllZCBDUyBFT0MgQ0EgMDMCEzMADlCgHMDpGqhTOBMAAAAOUKAwDQYJYIZIAWUD
 # BAIBBQCgXjAQBgorBgEEAYI3AgEMMQIwADAZBgkqhkiG9w0BCQMxDAYKKwYBBAGC
-# NwIBBDAvBgkqhkiG9w0BCQQxIgQgv7oQgaQIN+bV24DvVdTjINTz/mapF1ch6khH
-# B1o+wtIwDQYJKoZIhvcNAQEBBQAEggGAcTkDbvI49gXdVEQDQBDeLrFWilTQ95Eg
-# 5fCjHfeeUA0Ry5OPwCk6FJAHW2SbEhr/coro8aSpA9cHY7hTqKAmplhbekACnoai
-# RFcQjpVYbA0Q9MOCXbY7/O2V4dyiBQcj1jfZAz2OyZvYwVvqwQfrryvElQKbV1fS
-# j+R2BHxumA60y66c3VAEpF9LdXN8aq0PBDRSWWDYdNDac081cAoICdJlJat0TQNK
-# dDw4iDMXjs3TgzRxGuHy5rYYdNEp9Lb7KkITaUlJbe0mZ8TKG2RBW+4oLoaWvaKk
-# dBQYKOwZlwS6pmwI3pBgK9eLylPDrbhdk2i41129EdfstqpykSYxxiS7Ws5mNhuk
-# R0N3/eWfwaQHJRhqpggZMP2IfBRxrY5/QdjtMwQTDHxqR/XmZuWxY8wuJ0PFz76u
-# YUSevnwJDFPz4susEKwxd0Cr/0yCNBh+vo/cGIWYCfzc3UHHfZt3jmTslZP6gzNV
-# DtfADvA2q9xcFCA7vCx/okIbfzcp6A4YoYIYFDCCGBAGCisGAQQBgjcDAwExghgA
+# NwIBBDAvBgkqhkiG9w0BCQQxIgQggjs8/N63Iu/uEthk1r4Me5GUFEE1VfNpZHw6
+# 4a88+QUwDQYJKoZIhvcNAQEBBQAEggGAYP3DS/m4OGyLrBbzBz2fc9qLOZOHZ/VS
+# /pkSkJcBxCl3UArfknWobxk5eADKTkx0EF4MVyDAjlrlSWdLx9OSRwVPw5F1wH5b
+# wKseAhrhcwLTNR51UwsnQVXm5v6oLY8BL5r6zjHHyvwFvBvw9ptYqIyWhU+46KgM
+# C7U1PTPHyrNZlBexmYWtnqLB2CHj0KAeIVwQL+ss6RsEj6hzAUIh/up3JzMEWTqU
+# Sij4HuFCJcGAdPlJq0ZyjwxH8juVutZJryLgJT181N4hao9r/afYeTBo9hrxQsv4
+# igeEIcQS8QIQTboTQ8O4652OekXtVKimbShCY96UrXlzEttoim4d9ceqq2sEj2rP
+# 8NVf3U+L3RLYyRctffJ+LaAGchii4a5WYxjTCUj9Fm3Fw/YDgBBJeKZSXaBCS8/l
+# j7vFxUt6ANvNjk5Lf0OeUYeZ2R2XkWdg2G+LKOFVVroVI+lZpPjWE0mZJLIX9TuY
+# 7wCuvI/IgjNYrkLkjSOtbO8WJIo2NNuOoYIYFDCCGBAGCisGAQQBgjcDAwExghgA
 # MIIX/AYJKoZIhvcNAQcCoIIX7TCCF+kCAQMxDzANBglghkgBZQMEAgEFADCCAWIG
 # CyqGSIb3DQEJEAEEoIIBUQSCAU0wggFJAgEBBgorBgEEAYRZCgMBMDEwDQYJYIZI
-# AWUDBAIBBQAEILvH7PEJ1bro/PD1j8VIL4sfp865M7G2xD1wmH09IkUIAgZrJPFc
-# 2lIYEzIwMjYxMjIzMDg1MTU2LjM4OFowBIACAfSggeGkgd4wgdsxCzAJBgNVBAYT
+# AWUDBAIBBQAEIAlRSTTCpkJXdKg/ZjxmhwKpCy/YOdB7OCF+iqeFiwk8AgZrJPFe
+# jMsYEzIwMjYxMjIzMTMyNzA1LjIxN1owBIACAfSggeGkgd4wgdsxCzAJBgNVBAYT
 # AlVTMRMwEQYDVQQIEwpXYXNoaW5ndG9uMRAwDgYDVQQHEwdSZWRtb25kMR4wHAYD
 # VQQKExVNaWNyb3NvZnQgQ29ycG9yYXRpb24xJTAjBgNVBAsTHE1pY3Jvc29mdCBB
 # bWVyaWNhIE9wZXJhdGlvbnMxJzAlBgNVBAsTHm5TaGllbGQgVFNTIEVTTjo3ODAw
@@ -763,8 +767,8 @@ $Window.Add_KeyDown({
 # cm9zb2Z0IENvcnBvcmF0aW9uMTIwMAYDVQQDEylNaWNyb3NvZnQgUHVibGljIFJT
 # QSBUaW1lc3RhbXBpbmcgQ0EgMjAyMAITMwAAAF4uEW4cdpzvBQAAAAAAXjANBglg
 # hkgBZQMEAgEFAKCCBJ8wEQYLKoZIhvcNAQkQAg8xAgUAMBoGCSqGSIb3DQEJAzEN
-# BgsqhkiG9w0BCRABBDAcBgkqhkiG9w0BCQUxDxcNMjYxMjIzMDg1MTU2WjAvBgkq
-# hkiG9w0BCQQxIgQgrvyl76yewHo64D/PzIkEo//DNrpXyJRb8hjdyxQNBL4wgbkG
+# BgsqhkiG9w0BCRABBDAcBgkqhkiG9w0BCQUxDxcNMjYxMjIzMTMyNzA1WjAvBgkq
+# hkiG9w0BCQQxIgQgvQMv2NraYI5QHH5ReM/yDY4BS63KEcMuu4Y7anDapvIwgbkG
 # CyqGSIb3DQEJEAIvMYGpMIGmMIGjMIGgBCDZ9WbMO4dGDK2ZdHltUvszCHQIaqqi
 # z7eQNuZeUFfuozB8MGWkYzBhMQswCQYDVQQGEwJVUzEeMBwGA1UEChMVTWljcm9z
 # b2Z0IENvcnBvcmF0aW9uMTIwMAYDVQQDEylNaWNyb3NvZnQgUHVibGljIFJTQSBU
@@ -787,15 +791,16 @@ $Window.Add_KeyDown({
 # kciXsskbFlrbVhw9DKiw1anSQzyVlhO0/3W70G0Fuk2z69yGTzdCPgsTKyJqj5k9
 # ICHOUWd8gnmHpP/MWUy0xk80Kz09YWFYBrHCgjRy/xe84eQb/kSs62YFsRt/mTqK
 # i7yEQ9ryvl14aBePgBZWhBg9OqQ7y4DAHipdGQAijZ2d4JczveJtb8TWbQ7gMA0G
-# CSqGSIb3DQEBAQUABIICAGHdVJCpeg41iOdWf0I9WRuSmfvWQelCSWvoGR0MpduE
-# Yqh/fIfaYdHSfmZK/DNVAT6BnpqruOgZLbdgRUBzYHvJkuTbDDcCuhUzcvKReC8v
-# TRGxaNzmTz2Lyk3UE6KARRZQ9Tcgb3GD9p5r+4GPkws3BqU3bAdVeDlylZGjk6gq
-# gbFdFfeRHyu/snOs8dKRs1hoJ6U/MoXvzL6eci/SBcmw0jo+bXS2Go3IKUg3z07+
-# zu3mOOGxHejDbfHJOJhkHF6eWILby0Sn9QsXYANv2g+rRHu5yhkVJ/FBITYgF8y1
-# 3sCinnlkUE244VdZuuLdn6AEQLD+xWHtLhaj2+PjmQWtzyIpM/5qOUlwHLWbrkz0
-# XST/4gce0i3j1Zj4x5AlaKrXI6HyYSfKtqxBupjqpktKu4npdJygOLPWL4VXI3/N
-# /o1MZ+hr7BqBapyoKNFBknw10+NAInt7YYmleRRdraqY31n8LNKU02eHqAkrlUN3
-# +btRdeOzvZvCbETUj2XmV/mimtlqUAQOmpKIV5KjJuhbEeX34UmfDuchbWoGgSVb
-# ib4Xi2sRtR34+B36r674We8RHSbJsi+un5DLGxdColWng8Q10oaMlvceNzUcvdK5
-# C2G+cQGQQZ+NUN8XjN1e9ozbeOTWY5U+wjhVM2+Of3iTAE8Bv1pY/v392vEMze5H
+# CSqGSIb3DQEBAQUABIICACIOK9KZ+Bc9nNT6VpLx7LYrX2rqA7w2O486sEF3xTa6
+# rm8YtwWHcu9H0Zc49bBkE3z0lI0dWXB8BGWboJAx+B8jGz5Yp2IT92O/h48a8n1a
+# k8FhfFB1db0uFtqEPTpjcxnmqarkmLQwyOs5GrvBw6CsXe+zjMxNeAIEEExVooRs
+# oxj0Kuc9h+9+baWrXUH5CFpec+PFwS8E1KhXCOJrqvlefpFJDCRc0GbZ6N6GRMhT
+# 9tsRSnup9+lzx6DmFcMs7Rxtk16FI2VPOA6LYI1trU9MG5+iaIefVXzQ94DNROTR
+# 1N1reYYgrjOPcQcRMRRXFllHFm43o0p6oZ3t+kJ578TtuXs0lJ3SWSpps3++yZHa
+# IdNhYcjBTcmd/Hsh3NxGrw7/Da5tK+DdSByigLxUFJQ1tgIgSSs6VxPHcUr2RhxP
+# O0Xka8+A3omAlxac3YXSMR61f0hIjoad6SpnB0E/HQy4xLdpxIInKn5BJ0J03588
+# wumqO7lCPcnnurLlpAPR7LigZWUkQBtDAaxoIpiW3uFtJcZK9/Q+V/pxIIwSW/uC
+# C2RLEXxy6V8W2Dd9ubsq9zzZuu3qG8poUO5gc+8wUFcV7tKtjJHZGeHVLX/MuUMW
+# wyY32cBDdyQbj6rL6zZ+/lIufoxjTSYsDGV511JR5qpwchQcOawhe94LA4y4a3iB
 # SIG # End signature block
+
